@@ -1,4 +1,4 @@
 
-SilverStripe\Dev\DbBuild:
+SilverStripe\Dev\Command\DbBuild:
   classname_value_remapping:
     InStorePayment: Sunnysideup\PaymentInstore\InStorePayment
